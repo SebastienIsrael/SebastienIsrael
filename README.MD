@@ -9,10 +9,10 @@
 
 <div align="center">
   <a href="https://www.linkedin.com/in/sebastien-israel-4807a3378" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-282A36?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/>
   </a>
   <a href="mailto:sebastienisra007@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+    <img src="https://img.shields.io/badge/Gmail-282A36?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Gmail"/>
   </a>
 </div>
 
@@ -67,6 +67,6 @@
 ### 📈 Estatísticas no GitHub
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=SebastienIsrael&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&hide_border=true"/>
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SebastienIsrael&layout=compact&langs_count=6&theme=dracula&hide_border=true"/>
+  <img height="170em" src="https://github-readme-streak-stats.herokuapp.com/?user=SebastienIsrael&theme=dracula&hide_border=true" alt="GitHub Streak" />
+  <img height="170em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=SebastienIsrael&theme=dracula&utcOffset=-3" alt="Produtividade" />
 </div>
