@@ -20,21 +20,37 @@
 
 ### 🚀 Sobre Mim
 
-* 🎓 **Formação:** Graduando em Engenharia de Software na Estácio (1º Semestre).
+* 🎓 **Formação:** Graduando em Engenharia de Software na Estácio (3º Semestre).
 * 🐍 **Foco Técnico:** Desenvolvimento em **Python** voltado para automação de tarefas e análise de dados.
 * 🌍 **Idiomas:** Fluente em **Português** e **Francês**, com **Inglês Avançado** (pronto para ambientes internacionais e leitura de documentação técnica).
 * 🎯 **Objetivo:** Buscando minha primeira oportunidade de **Estágio** ou **Desenvolvedor Júnior** para contribuir com código limpo e aprender com times experientes.
 
 ---
 
-### 🛠️ Stack & Ferramentas
-
+**Linguagem & Frameworks**
 <div align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-  <!-- Dica: Adicione bibliotecas Python conforme for aprendendo, ex: Pandas, Requests, PyAutoGUI -->
+  <img src="https://img.shields.io/badge/Python-282A36?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-282A36?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Pydantic-282A36?style=for-the-badge&logo=pydantic&logoColor=E92063" alt="Pydantic" />
+  <img src="https://img.shields.io/badge/Pytest-282A36?style=for-the-badge&logo=pytest&logoColor=0A9EDC" alt="Pytest" />
+</div>
+
+<br>
+
+**Banco de Dados & ORM**
+<div align="left">
+  <img src="https://img.shields.io/badge/PostgreSQL-282A36?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQLite-282A36?style=for-the-badge&logo=sqlite&logoColor=003B57" alt="SQLite" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-282A36?style=for-the-badge&logo=sqlalchemy&logoColor=D71F00" alt="SQLAlchemy" />
+</div>
+
+<br>
+
+**Versionamento & Ambiente**
+<div align="left">
+  <img src="https://img.shields.io/badge/Git-282A36?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-282A36?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-282A36?style=for-the-badge&logo=visual-studio-code&logoColor=007ACC" alt="VS Code" />
 </div>
 
 ---
@@ -43,8 +59,8 @@
 
 > *Aqui estão alguns dos repositórios onde aplico meus conhecimentos da faculdade e estudos autodidatas:*
 
-* **[Nome do seu Projeto 1](https://github.com/SebastienIsrael):** *Breve descrição do que o código faz (ex: Script em Python para automatizar a organização de arquivos).*
-* **[Lógica de Programação & Algoritmos](https://github.com/SebastienIsrael):** *Repositório dedicado aos exercícios e desafios resolvidos durante o 1º semestre.*
+* **[Oder Management API](https://github.com/SebastienIsrael/order_management_api):** *API RESTful para gestão de estoque e processamento de pedidos construída com FastAPI e Pydantic, focada em arquitetura em camadas e integridade de dados.*
+* **[Lógica de Programação & Algoritmos](https://github.com/SebastienIsrael/coding-challenges):** *Repositório dedicado aos exercícios e desafios resolvidos durante a minha formação academico.*
 
 ---
 
