@@ -1,34 +1,56 @@
+<div align="center">
+  <!-- Banner dinâmico com efeito de digitação -->
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=BD93F9&center=true&vCenter=true&width=600&lines=Ol%C3%A1%2C+eu+sou+o+Sebastien+Israel!+%F0%9F%91%8B;Engenharia+de+Software+%7C+Python+Developer;Portugu%C3%AAs+%E2%80%A2+Fran%C3%A7ais+%E2%80%A2+Ingl%C3%AAs" alt="Typing SVG" />
+</div>
 
-# Olá, eu sou o Sebastien Israel! 👋
-
-### 📈 Estatísticas
-<p align="left">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SebastienIsrael&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SebastienIsrael&layout=compact&langs_count=7&theme=dracula"/>
+<p align="center">
+  Estudante de <b>Engenharia de Software</b> focado no ecossistema <b>Python</b>, automação e análise de dados. Construindo uma base sólida em lógica de programação e desenvolvimento de sistemas para resolver problemas reais.
 </p>
 
-### 🛠️ Tecnologias e Ferramentas
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-
-### 👨‍💻 Acadêmico de Engenharia de Software | Entusiasta de Python & Automação
----
-Atualmente estou cursando o 1º semestre de **Engenharia de Software** na Estácio. Sou apaixonado por tecnologia e estou construindo uma base sólida em lógica de programação e desenvolvimento de sistemas, com foco inicial no ecossistema Python.
+<div align="center">
+  <a href="https://www.linkedin.com/in/sebastien-israel-4807a3378" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:sebastienisra007@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+</div>
 
 ---
 
-### 🚀 Sobre mim
-- 🎓 Graduando em Engenharia de Software (1/8).
-- 🐍 Focado em dominar **Python** para automação e análise de dados.
-- 💡 Buscando minha primeira oportunidade como Estagiário ou Desenvolvedor Júnior.
-- 🗣️ Fluente em Francês, Português e Ingles Avançado .
+### 🚀 Sobre Mim
 
+* 🎓 **Formação:** Graduando em Engenharia de Software na Estácio (1º Semestre).
+* 🐍 **Foco Técnico:** Desenvolvimento em **Python** voltado para automação de tarefas e análise de dados.
+* 🌍 **Idiomas:** Fluente em **Português** e **Francês**, com **Inglês Avançado** (pronto para ambientes internacionais e leitura de documentação técnica).
+* 🎯 **Objetivo:** Buscando minha primeira oportunidade de **Estágio** ou **Desenvolvedor Júnior** para contribuir com código limpo e aprender com times experientes.
 
+---
 
-### 📫 Como me encontrar
+### 🛠️ Stack & Ferramentas
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sebastien-israel-4807a3378)
-[![E-mail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sebastienisra007@gmail.com)
+<div align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+  <!-- Dica: Adicione bibliotecas Python conforme for aprendendo, ex: Pandas, Requests, PyAutoGUI -->
+</div>
+
+---
+
+### 📂 Projetos & Estudos em Destaque
+
+> *Aqui estão alguns dos repositórios onde aplico meus conhecimentos da faculdade e estudos autodidatas:*
+
+* **[Nome do seu Projeto 1](https://github.com/SebastienIsrael):** *Breve descrição do que o código faz (ex: Script em Python para automatizar a organização de arquivos).*
+* **[Lógica de Programação & Algoritmos](https://github.com/SebastienIsrael):** *Repositório dedicado aos exercícios e desafios resolvidos durante o 1º semestre.*
+
+---
+
+### 📈 Estatísticas no GitHub
+
+<div align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=SebastienIsrael&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SebastienIsrael&layout=compact&langs_count=6&theme=dracula&hide_border=true"/>
+</div>
